@@ -1,16 +1,24 @@
-## Hi there 👋
+# ¡Hola! Soy Diego Estefania 👋
 
-<!--
-**Destefania098/Destefania098** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Futuro Ingeniero en Sistemas enfocado en el desarrollo **Backend (Java)** y la automatización de pruebas **(QA Testing)**. Actualmente adelantando materias clave y construyendo proyectos reales en mis vacaciones.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Mi Enfoque Actual (Plan 3 Meses)
+- ☕ **Backend:** Dominando Java, Programación Orientada a Objetos (POO) y Bases de Datos (SQL).
+- 🧪 **QA Automation:** Aprendiendo automatización de pruebas con Python y Selenium.
+- ⚙️ **Herramientas:** Git, GitHub y fundamentos de arquitectura de software.
+
+### 🛠️ Tecnologías en las que me estoy especializando
+- **Lenguajes:** Java, Python, SQL
+- **Control de Versiones:** Git, GitHub
+- **Automatización:** Selenium WebDriver
+
+---
+
+### 📈 Mis Metas a Corto Plazo
+- [ ] Construir y desplegar 2 proyectos robustos con Spring Boot + Bases de Datos.
+- [ ] Desarrollar scripts de automatización para pruebas de software reales.
+- [ ] Lograr la fluidez técnica en Inglés B1.
+
+📫 **¿Cómo contactarme?:** diegoestefania098@gmail.com • 
